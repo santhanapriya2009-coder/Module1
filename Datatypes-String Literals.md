@@ -9,10 +9,10 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-men_stepped_on_the_moon = input("Enter something: ")
+men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
 ## Output
-Enter something: Neil Armstrong
-Neil Armstrong
+<img width="427" height="257" alt="Screenshot 2026-12-13 190249" src="https://github.com/user-attachments/assets/8a9b8a94-12de-4099-bb33-ebc361c89942" />
+
 ## Result
-The input string is stored in the variable men_stepped_on_the_moon and printed.
+Successfully wrote a Python program to read a string from the user and then print it.
