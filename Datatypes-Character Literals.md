@@ -8,10 +8,12 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 2. Print the character `'a'`.
 
 ## 🧾 Program
-print('T')
-print('a')
+x='T'
+y='a'
+print(x)
+print(y)
 ## Output
-T
-a
+<img width="112" height="182" alt="Screenshot 2026-12-13 185919" src="https://github.com/user-attachments/assets/b72d62e4-72e5-43d7-a5fc-37f18859eaac" />
+
 ## Result
-The characters 'T' and 'a' are printed on separate lines.
+Successfully wrote a Python program that prints the characters 'T' and 'a' using character literals.
